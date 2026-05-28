@@ -1,0 +1,25 @@
+body{
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding:20px;
+}
+main {
+    border: 1px solid #bd0a0a;
+    height: 50vh;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    margin-top: 32px;
+    margin-bottom: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+
+}
+#divbio{
+    border: 1px solid #bd0a0a;
+}
+#divgallery{
+    border: 1px solid #23c790ab;
+}
