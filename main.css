@@ -35,7 +35,7 @@ h3{
 img{
     object-fit: contain;
     width: 100%;
-    height: 100%;
+    height: 50%;
 
 }
 p{
@@ -49,12 +49,13 @@ p{
     display: flex;
     align-items: center;
     justify-content: center;
+    
 
     
 }
 img[alt="Stunning Pictures"] {
     width: 50px;
-    height: 100px;
+    height: 50px;
     
 }
 #header h1{
@@ -63,3 +64,9 @@ img[alt="Stunning Pictures"] {
     align-items: center;
     align-content: center;
 }
+
+
+ul {
+  display: flex;
+  gap: 2rem;
+  list-style: none;}
